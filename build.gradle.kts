@@ -5,7 +5,7 @@ plugins {
 }
 
 val MINECRAFT_VERSION by extra { "26.4" }
-val NEOFORGE_VERSION by extra { "26.4.0.0-beta" }
+val NEOFORGE_VERSION by extra { "26.4.0.34-beta" }
 val FABRIC_LOADER_VERSION by extra { "0.20.1" }
 val FABRIC_API_VERSION by extra { "0.169.2+26.4" }
 
